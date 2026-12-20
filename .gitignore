@@ -13,9 +13,13 @@ env/
 !.env.example
 
 # Local datasets
-data/*
-!data/**/
-!data/**/.gitkeep
+data/**/*.csv
+data/**/*.json
+data/**/*.jsonl
+data/**/*.parquet
+
+# Generated reports
+reports/*.csv
 
 # Jupyter
 .ipynb_checkpoints/
